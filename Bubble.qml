@@ -116,7 +116,7 @@ OverlayWindow {
     cols: Place.SIZES[root.orbSize]
     dot: 2
     rest: 0.6
-    framed: true
+    framed: false
     mode: root.voice.orbMode
     level: root.voice.level
     listenColor: root.voice.listenColor
